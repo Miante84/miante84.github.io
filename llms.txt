@@ -1,0 +1,19 @@
+# SaaS Security & EU Readiness Kit
+
+> A $29 digital kit for small SaaS developers: generate a CycloneDX SBOM for npm and Python projects, check dependencies against the OSV vulnerability database, and use EU CRA/NIS2 decision aids plus a security checklist and incident templates.
+
+The kit is a one-time ZIP download delivered through Gumroad. It is general information and templates, not legal advice and not a compliance certification.
+
+What you give it: your project's dependency files (npm or Python).
+What it produces: a CycloneDX SBOM and a list of known vulnerabilities from OSV (internet connection required).
+What it does not do: it does not cover ecosystems other than npm and Python, and it does not replace a lawyer or an audit.
+
+Price: $29 one-time. Support: supportvirbmo@gmail.com
+
+## Product
+- [Product page](https://boublei.gumroad.com/l/VirBMo): price, contents and download
+
+## Guides
+- [EU Cyber Resilience Act deadlines for small SaaS developers](https://miante84.github.io/cra-deadlines.html): reporting duties since 11 September 2026, full application 11 December 2027
+- [How to generate a CycloneDX SBOM for an npm or Python project](https://miante84.github.io/cyclonedx-sbom.html): steps and why the CRA cares
+- [Does NIS2 apply to my small SaaS company?](https://miante84.github.io/nis2-small-saas.html): size thresholds and decision path
